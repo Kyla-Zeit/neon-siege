@@ -1,0 +1,12 @@
+Neon Siege - start here
+=======================
+
+1. Unzip this package anywhere, such as your Desktop.
+2. Double-click NeonSiege.exe and press Enter on the title screen to start a run.
+3. Move with WASD or the arrow keys, aim with the mouse, hold left click to fire, and dash with Space.
+
+Good to know
+------------
+- No .NET install, account, or API key is required. The package is self-contained.
+- Windows may show an unsigned-app prompt the first time because the game is not code-signed.
+- Your best score, best wave, and best time are saved to neon_siege_highscore.json beside the executable. Delete that file to reset your records, and copy it elsewhere to back them up.
