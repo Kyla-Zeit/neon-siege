@@ -8,9 +8,15 @@ The result is a deliberately small but complete arcade loop built around one ide
 
 > **Platform:** Windows desktop (`net8.0-windows`). Neon Siege is a native WinForms game, so there is no browser-hosted live demo.
 
-## Download and play
+## Download for Windows
 
-The intended visitor path is the downloadable Windows package on the [Releases page](https://github.com/Kyla-Zeit/neon-siege/releases): unzip it, double-click `NeonSiege.exe`, and play. The package is self-contained, so no .NET install is required. Until that release is published, [Run locally](#run-locally) below is the working path, and it needs Windows and the .NET 8 SDK.
+**[Download Neon Siege for Windows (latest release)](https://github.com/Kyla-Zeit/neon-siege/releases/latest)**
+
+1. Download `NeonSiege-windows.zip` from the latest release.
+2. Unzip it anywhere, keeping all of the files together in one folder.
+3. Double-click `NeonSiege.exe`, and press `Enter` on the title screen to start a run.
+
+No .NET install, account, or API key is required: the package is self-contained for Windows. Because the game is unsigned, Windows SmartScreen may warn on first run — choose **More info**, then **Run anyway**. Your best score, best wave, and best time are saved beside the executable in `neon_siege_highscore.json`; delete that file to reset your records, or copy it elsewhere to back them up.
 
 ## Game preview
 
@@ -412,7 +418,7 @@ Neon Siege is intentionally small, but it covers a surprisingly broad slice of g
 
 Neon Siege is a portfolio-scale arcade game rather than a commercial release. It currently uses generated GDI+ shapes instead of sprite assets, Windows system sounds rather than a full audio pipeline, a single arena, and one persistent best-run record rather than a full leaderboard.
 
-Potential future extensions include dedicated audio assets, additional bosses and arenas, weapon selection, a local top-10 leaderboard, richer visual assets, controller support, and a packaged executable release.
+Potential future extensions include dedicated audio assets, additional bosses and arenas, weapon selection, a local top-10 leaderboard, richer visual assets, and controller support.
 ## Licence
 
 No licence file is included, so no licence to reuse this code is granted. It is published as a portfolio project for review.
